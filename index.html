@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Cache-Control" content="no-cache">
+<title>Twin Health · India — Live Members and Outcomes</title>
+<style>
+:root{--bg:#eef2f4;--ink:#0f2d35;--ink2:#16323a;--muted:#5f7178;--line:#e3e9eb;--card:#fff;
+--teal-d:#0c6b62;--teal:#14a085;--teal-l:#8fd5c3;--teal-t:#e2f4ee;--base:#5a4ed6;--base-l:#b9b3ee;
+--purple:#5a4ed6;--purple-t:#eeecfb;--amber-t:#fbeed6;--amber-d:#7a4f0a;--eq:#eef2f4;
+--shadow:0 1px 3px rgba(16,45,53,.06),0 8px 24px rgba(16,45,53,.05);color-scheme:light}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.header{background:linear-gradient(120deg,#2d2a45 0%,#332f57 60%,#3a3768 100%);color:#fff;padding:22px 0;margin-bottom:22px}
+.header .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;gap:14px;align-items:center}
+.logo{width:50px;height:50px;border-radius:13px;background:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.brand h1{font-size:23px;margin:0;font-weight:800;letter-spacing:-.3px}
+.brand p{margin:3px 0 0;color:#cfd9ec;font-size:13.5px}
+.hmeta{text-align:right}
+.badge{display:inline-block;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:5px 13px;font-size:12px;letter-spacing:.5px;color:#e3e8f5}
+.hmeta .asof{margin-top:9px;font-size:13px;color:#cfd9ec}.hmeta .asof b{color:#fff}
+.panel{background:transparent;margin:0 0 30px;padding:2px 0}
+.qhead{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.qhead .l{display:flex;align-items:center;gap:10px}
+.qtag{background:var(--purple);color:#fff;font-weight:800;font-size:12px;border-radius:6px;padding:3px 8px;letter-spacing:.4px}
+.qhead h2{font-size:20px;margin:0;font-weight:800;letter-spacing:-.3px}
+.qhead .note{font-size:12.5px;color:var(--muted);margin-top:4px}
+.sub-h{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap;margin:22px 0 12px}
+.sub-h h3{font-size:16.5px;margin:0;font-weight:800;padding-left:10px;border-left:4px solid var(--teal)}
+.sub-h .note{font-size:12.5px;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.kpi{background:var(--card);border-radius:12px;padding:14px 14px 13px;box-shadow:var(--shadow);border-left:4px solid var(--teal)}
+.kpi.p{border-left-color:var(--purple)}
+.kpi .lbl{font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:700;line-height:1.3;min-height:28px}
+.kpi .val{font-size:27px;font-weight:800;margin:4px 0 4px;letter-spacing:-.8px;color:var(--ink2)}
+.kpi .val small{font-size:15px;font-weight:700;color:var(--muted);letter-spacing:0}
+.kpi .d{font-size:12px;color:var(--muted);line-height:1.35}
+.kpi .d b{color:var(--teal-d)}
+.grid{display:grid;gap:14px}.g2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{background:var(--card);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);min-width:0}
+.card h4{margin:0 0 2px;font-size:14.5px;font-weight:800}
+.card .cs{margin:0 0 12px;font-size:12.5px;color:var(--muted)}
+.card+.card{margin-top:0}
+.mt{margin-top:14px}
+.brow{display:grid;grid-template-columns:minmax(0,42%) minmax(0,1fr) 92px;gap:10px;align-items:center;padding:6px 0;border-radius:6px}
+.brow:focus,.prow:focus,.mx td:focus{outline:2px solid var(--teal);outline-offset:1px}
+.blbl{font-size:13px;line-height:1.25}
+.btrack{height:10px}
+.bar{height:10px;border-radius:0 4px 4px 0;min-width:2px}
+.bval{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bval b{font-size:13.5px}.bval span{font-size:12px;color:var(--muted);margin-left:6px}
+.callout{margin-top:12px;padding:10px 12px;border-radius:10px;background:var(--teal-t);font-size:12.8px;color:var(--ink2)}
+.callout.p{background:var(--purple-t)}
+.callout b{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
+.stat{background:var(--card);border-radius:12px;padding:13px 14px;box-shadow:var(--shadow)}
+.stat .lbl{font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--muted);font-weight:700}
+.stat .big{font-size:23px;font-weight:800;letter-spacing:-.5px;margin-top:4px;color:var(--ink2)}
+.stat .big .arr{color:var(--teal);font-weight:700;margin:0 4px}
+.stat .big .from{color:var(--muted);font-weight:700}
+.stat .d{font-size:12px;color:var(--muted);margin-top:2px}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin:0 0 10px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.prow{display:grid;grid-template-columns:118px minmax(0,1fr);gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.prow:last-child{border-bottom:0}
+.prow.explor{border-top:1px solid var(--line);margin-top:4px}
+.mscols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.mscols .prow.total{grid-column:1/-1}
+@media (max-width:720px){.mscols{grid-template-columns:minmax(0,1fr)}}
+.prow.total{background:var(--teal-t);border-radius:8px;padding-left:8px;padding-right:8px}
+.prow.explor .plbl{color:var(--muted)}
+.plbl{font-size:13px;font-weight:600;line-height:1.25}
+.plbl small{display:block;font-weight:400;font-size:11px;color:var(--muted)}
+.pbars{display:flex;flex-direction:column;gap:3px}
+.pb{display:flex;align-items:center;gap:8px;height:12px}
+.pb .bar{height:9px}
+.pv{font-size:12px;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pv.strong{color:var(--ink);font-weight:700}
+.mx{width:100%;border-collapse:separate;border-spacing:2px;font-variant-numeric:tabular-nums;table-layout:fixed}
+.mx th{font-size:11.5px;color:var(--muted);font-weight:700;text-align:center;padding:4px 2px;line-height:1.2}
+.mx th.corner{text-align:left;font-weight:600;font-size:11px}
+.mx tbody th,.mx tfoot th{text-align:left;color:var(--ink);font-size:12px}
+.mx td{text-align:center;padding:7px 2px;border-radius:6px;font-size:13px}
+.mx td b{display:block;font-size:14px}
+.mx td span{display:block;font-size:11px;color:var(--muted)}
+.mx td.lo{background:var(--teal-t)}.mx td.eq{background:var(--eq)}.mx td.hi{background:var(--eq)}
+.mx td.lo span{color:var(--teal-d)}
+.mx td.tot,.mx tfoot td{color:var(--muted);font-weight:700;font-size:12.5px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.chip{font-size:12px;border-radius:999px;padding:4px 10px}
+.chip.lo{background:var(--teal-t);color:var(--teal-d)}.chip.eq{background:var(--eq);color:var(--ink2)}.chip.hi{background:var(--amber-t);color:var(--amber-d)}
+.chip b{font-weight:800}
+.tblwrap{overflow-x:auto}
+.tbl{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:13px}
+.tbl th,.tbl td{padding:8px 8px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+.tbl thead th{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:700;white-space:normal;vertical-align:bottom}
+.tbl th:first-child,.tbl td:first-child{text-align:left;white-space:normal;min-width:92px}
+.tbl td.wt{white-space:normal;min-width:150px;line-height:1.3}
+.tbl td.wt .muted{display:block;font-size:11.5px}
+.tbl tbody th{font-weight:700}
+.tbl tr.sub th{font-weight:400;padding-left:24px;color:var(--muted)}
+.tbl tr.sub td{color:var(--muted)}
+.tbl tr.focus{background:var(--teal-t)}
+.tbl tr.total th,.tbl tr.total td{border-top:2px solid var(--line);font-weight:700}
+.tbl td.chg{font-weight:700;color:var(--teal-d)}
+.muted{color:var(--muted);font-weight:400;font-size:12px}
+.quad{display:grid;grid-template-columns:96px minmax(0,1fr) minmax(0,1fr);gap:6px;font-variant-numeric:tabular-nums}
+.quad .h{font-size:11.5px;color:var(--muted);font-weight:700;text-align:center;align-self:end;padding-bottom:2px}
+.quad .rh{font-size:12px;font-weight:700;align-self:center}
+.quad .q{border-radius:10px;padding:12px;background:var(--eq);text-align:center}
+.quad .q b{display:block;font-size:22px;letter-spacing:-.5px}
+.quad .q span{font-size:12px;color:var(--muted)}
+.quad .q.both{background:var(--purple);color:#fff}.quad .q.both span{color:#e6e3fb}
+.quad .q em{display:block;font-style:normal;font-size:11px;margin-top:2px}
+.defs{margin:12px 2px 0;font-size:11.8px;color:var(--muted);line-height:1.5}
+.defs p{margin:0 0 4px}
+.defs b{color:var(--ink2);font-weight:700}
+.foot{font-size:11.5px;color:var(--muted);padding:6px 0 40px;border-top:1px solid #d9e1e4;margin-top:8px}
+.tip{position:fixed;z-index:10;pointer-events:none;background:#16323a;color:#fff;font-size:12px;padding:6px 9px;border-radius:7px;max-width:300px;opacity:0;transition:opacity .08s;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.g32{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
+.g3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:900px){.g3{grid-template-columns:minmax(0,1fr)}}
+.toc{display:flex;gap:8px;flex-wrap:wrap;margin:-6px 0 20px}
+.toc a{font-size:12.5px;color:var(--ink2);text-decoration:none;background:var(--card);border-radius:999px;padding:5px 12px;box-shadow:var(--shadow)}
+.toc a:hover,.toc a:focus{background:var(--teal-t)}
+.qtag.t{background:var(--teal)}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.tile{background:var(--card);border-radius:12px;padding:12px 14px;box-shadow:var(--shadow);border-top:4px solid var(--teal)}
+.tile:focus{outline:2px solid var(--teal);outline-offset:1px}
+.tile .nm{font-size:12.5px;font-weight:800;line-height:1.25;min-height:32px}
+.tile .pct{font-size:24px;font-weight:800;letter-spacing:-.5px;color:var(--ink2);margin-top:2px}
+.tile .ct{font-size:12px;color:var(--muted)}
+.tile .cr{font-size:11px;color:var(--muted);margin-top:4px;line-height:1.3}
+.mini{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mini .m{background:var(--bg);border-radius:10px;padding:10px 12px}
+.mini .m .lbl{font-size:11px;text-transform:uppercase;letter-spacing:.4px;color:var(--muted);font-weight:700}
+.mini .m .v{font-size:18px;font-weight:800;margin-top:2px;color:var(--ink2)}
+.mini .m .v .from{color:var(--muted);font-weight:700}
+.mini .m .v small{font-size:11.5px;color:var(--muted);font-weight:600}
+.mini .m .d{font-size:11.5px;color:var(--muted)}
+.tbl td.chgn{font-weight:700}
+.tbl tr.grp th,.tbl tr.grp td{border-top:2px solid var(--line)}
+@media (max-width:760px){.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.tiles,.mini{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:980px){.g32{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:760px){.kpis{grid-template-columns:repeat(3,minmax(0,1fr))}.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:720px){.g2{grid-template-columns:minmax(0,1fr)}.kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.hmeta{text-align:left}}
+@media (max-width:420px){.wrap{padding:0 16px}.kpis,.stats{grid-template-columns:minmax(0,1fr)}.brow{grid-template-columns:minmax(0,1fr) 84px}.brow .btrack{grid-column:1/-1;order:3}.prow{grid-template-columns:minmax(0,1fr)}}
+.kpis.k3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.kpis.k4{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:760px){.kpis.k4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.kpis.k3,.kpis.k4{grid-template-columns:minmax(0,1fr)}}
+.brow.wv{grid-template-columns:minmax(0,36%) minmax(0,1fr) 128px}
+@media (max-width:420px){.brow.wv{grid-template-columns:minmax(0,1fr) 128px}}
+@media print{body{background:#fff}.card,.kpi,.stat{box-shadow:none;border:1px solid var(--line)}.panel{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="header"><div class="wrap">
+  <div class="brand">
+    <div class="logo"><img src="data:image/png;base64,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" alt="Twin Health" style="width:38px;height:38px;object-fit:contain"></div>
+    <div><h1>Twin Health · India</h1><p>Live members, retention and clinical outcomes</p></div>
+  </div>
+  <div class="hmeta"><span class="badge">CONFIDENTIAL</span><div class="asof">Data as of <b id="asof">…</b></div></div>
+</div></div>
+<div class="wrap">
+<nav class="toc" aria-label="Sections">
+  <a href="#q3">Live members and HbA1c</a><a href="#q5">HbA1c and BMI cut-offs</a><a href="#snapshot">Health at the start</a>
+  <a href="#outcomes">Metabolic outcomes</a><a href="#progress">Progress over time</a><a href="#mscores">Metabolic scores</a><a href="#mental">Mental health</a><a href="#facescan">Facial scan and TCHS</a>
+</nav>
+<div id="content"><div class="card">Loading the latest numbers…</div></div>
+</div>
+<script>
+(function () {
+  var BANDS = ['Below 7%', '7 to 7.9%', '8 to 8.9%', '9% or above'];
+  function n(x) { return x == null || isNaN(x) ? '–' : Math.round(Number(x)).toLocaleString('en-US'); }
+  function fx(x, d) { return Number(x).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d }); }
+  function pc(a, b, d) { d = d == null ? 1 : d; return b ? (a / b * 100).toFixed(d) + '%' : '–'; }
+  function sg(x, d) { d = d == null ? 2 : d; var r = Math.abs(x).toFixed(d); if (Number(r) === 0) return r; return (x < 0 ? '−' : '+') + r; }
+  function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  function rowPct(v, t) { var x = t ? v / t * 100 : 0; return (x > 0 && x < 1) ? '&lt;1%' : Math.round(x) + '%'; }
+  function months(days) { return Math.max(1, Math.round(days / 30.44)); }
+
+  function barRows(items, total, color, unit) {
+    color = color || 'var(--teal)'; unit = unit || 'members';
+    var mx = Math.max.apply(null, items.map(function (i) { return i[1]; }).concat([1]));
+    return items.map(function (i) {
+      var w = Math.max(i[1] / mx * 100, 0.8);
+      return '<div class="brow" tabindex="0" data-tip="' + esc(i[0]) + ': ' + n(i[1]) + ' ' + unit + ' (' + pc(i[1], total) + ')">' +
+        '<div class="blbl">' + esc(i[0]) + '</div><div class="btrack"><div class="bar" style="width:' + w.toFixed(1) + '%;background:' + color + '"></div></div>' +
+        '<div class="bval"><b>' + n(i[1]) + '</b><span>' + pc(i[1], total) + '</span></div></div>';
+    }).join('\n');
+  }
+  function kpi(cls, lbl, val, d) {
+    return '<div class="kpi' + (cls ? ' ' + cls : '') + '"><div class="lbl">' + lbl + '</div><div class="val">' + val + '</div><div class="d">' + d + '</div></div>';
+  }
+
+  function pairRows(a) {
+    var N = a.n, rows = [], i, b, l;
+    var mx = 0;
+    for (i = 0; i < 4; i++) mx = Math.max(mx, a.baseTot[i] / N * 100, a.lateTot[i] / N * 100);
+    var scale = Math.max(60, Math.ceil(mx / 10) * 10);
+    for (i = 0; i < 4; i++) {
+      b = a.baseTot[i] / N * 100; l = a.lateTot[i] / N * 100;
+      rows.push('<div class="prow" tabindex="0" data-tip="' + esc(BANDS[i]) + ': baseline ' + n(a.baseTot[i]) + ' (' + b.toFixed(1) + '%) → latest ' + n(a.lateTot[i]) + ' (' + l.toFixed(1) + '%)">' +
+        '<div class="plbl">' + esc(BANDS[i]) + '</div><div class="pbars">' +
+        '<div class="pb"><div class="bar" style="width:' + (b / scale * 100).toFixed(1) + '%;background:var(--base)"></div><span class="pv">' + b.toFixed(1) + '%</span></div>' +
+        '<div class="pb"><div class="bar" style="width:' + (l / scale * 100).toFixed(1) + '%;background:var(--teal)"></div><span class="pv strong">' + l.toFixed(1) + '%</span></div>' +
+        '</div></div>');
+    }
+    b = a.lt6[0] / N * 100; l = a.lt6[1] / N * 100;
+    rows.push('<div class="prow explor" tabindex="0" data-tip="Below 6% (exploratory): baseline ' + n(a.lt6[0]) + ' (' + b.toFixed(1) + '%) → latest ' + n(a.lt6[1]) + ' (' + l.toFixed(1) + '%)">' +
+      '<div class="plbl">Below 6%<small>exploratory, not a target</small></div><div class="pbars">' +
+      '<div class="pb"><div class="bar" style="width:' + (b / scale * 100).toFixed(1) + '%;background:var(--base-l)"></div><span class="pv">' + b.toFixed(1) + '%</span></div>' +
+      '<div class="pb"><div class="bar" style="width:' + (l / scale * 100).toFixed(1) + '%;background:var(--teal-l)"></div><span class="pv">' + l.toFixed(1) + '%</span></div>' +
+      '</div></div>');
+    return rows.join('\n');
+  }
+  function matrixHtml(a) {
+    var head = BANDS.map(function (b) { return '<th>' + esc(b) + '</th>'; }).join('');
+    var body = BANDS.map(function (lbl, i) {
+      var cells = BANDS.map(function (lb, j) {
+        var v = a.matrix[i][j], cls = j < i ? 'lo' : (j === i ? 'eq' : 'hi');
+        return '<td class="' + cls + '" tabindex="0" data-tip="Baseline ' + esc(lbl) + ' → latest ' + esc(lb) + ': ' + n(v) + ' members, ' + pc(v, a.baseTot[i]) + ' of the row"><b>' + n(v) + '</b><span>' + rowPct(v, a.baseTot[i]) + '</span></td>';
+      }).join('');
+      return '<tr><th>' + esc(lbl) + '</th>' + cells + '</tr>';
+    }).join('');
+    return '<table class="mx"><thead><tr><th class="corner">Baseline ↓ · Latest →</th>' + head + '</tr></thead><tbody>' + body + '</tbody></table>';
+  }
+  function startTable(a) {
+    var rows = a.byStart.map(function (r, i) {
+      return '<tr><th>' + esc(BANDS[i]) + '</th><td>' + n(r[0]) + '</td><td>' + r[1].toFixed(2) + '%</td><td>' + r[2].toFixed(2) + '%</td><td class="chg">' + sg(r[2] - r[1]) + '</td></tr>';
+    }).join('');
+    var t = a.all;
+    rows += '<tr class="total"><th>All members</th><td>' + n(t[0]) + '</td><td>' + t[1].toFixed(2) + '%</td><td>' + t[2].toFixed(2) + '%</td><td class="chg">' + sg(t[2] - t[1]) + '</td></tr>';
+    return '<table class="tbl"><thead><tr><th>Baseline HbA1c</th><th>Members</th><th>Baseline mean</th><th>Latest mean</th><th>Change (points)</th></tr></thead><tbody>' + rows + '</tbody></table>';
+  }
+  function bmiTable(rows) {
+    var out = rows.map(function (r) {
+      var cls = r.label === '23 to 29.9' ? 'focus' : ({ 0: '', 1: 'sub', 2: 'total' })[r.level];
+      var wt = r.wtN ? sg(r.wtKg, 1) + ' kg (' + sg(r.wtPct, 1) + '%)<span class="muted">from ' + r.w0.toFixed(1) + ' kg · ' + n(r.wtN) + ' members</span>' : '–';
+      return '<tr class="' + cls + '"><th>' + esc(r.label) + '</th><td>' + n(r.n) + '</td><td>' + r.a0.toFixed(2) + '% → ' + r.a1.toFixed(2) + '%</td><td class="chg">' + sg(r.a1 - r.a0) + '</td>' +
+        '<td>' + pc(r.lt7, r.n) + '</td><td>' + pc(r.rev, r.n) + '</td><td class="wt">' + wt + '</td></tr>';
+    }).join('');
+    return '<table class="tbl"><thead><tr><th>Baseline BMI</th><th>Members</th><th>HbA1c baseline → latest</th><th>Change (points)</th>' +
+      '<th>Latest HbA1c below 7%</th><th>Remission without medicines*</th><th>Weight change at 1 year</th></tr></thead><tbody>' + out + '</tbody></table>';
+  }
+  function hiTable(rows) {
+    var out = rows.filter(function (r) { return r.level !== 1; }).map(function (r) {
+      var cls = r.level === 2 ? 'total' : (r.label === '23 to 29.9' ? 'focus' : '');
+      return '<tr class="' + cls + '"><th>' + esc(r.label) + '</th><td>' + n(r.hiN) + '</td><td>' + r.hiA0.toFixed(2) + '% → ' + r.hiA1.toFixed(2) + '%</td>' +
+        '<td class="chg">' + sg(r.hiA1 - r.hiA0) + '</td><td>' + pc(r.hiLt7, r.hiN) + '</td></tr>';
+    }).join('');
+    return '<table class="tbl"><thead><tr><th>Baseline BMI</th><th>Members</th><th>HbA1c baseline → latest</th><th>Change (points)</th><th>Latest HbA1c below 7%</th></tr></thead><tbody>' + out + '</tbody></table>';
+  }
+  function tilesHtml(tiles) {
+    return tiles.map(function (t) {
+      return '<div class="tile" tabindex="0" data-tip="' + esc(t[0]) + ': ' + n(t[1]) + ' of ' + n(t[2]) + ' members tested (' + pc(t[1], t[2]) + ')">' +
+        '<div class="nm">' + esc(t[0]) + '</div><div class="pct">' + pc(t[1], t[2]) + '</div><div class="ct">' + n(t[1]) + ' of ' + n(t[2]) + ' tested</div>' +
+        '<div class="cr">' + esc(t[3]) + '</div></div>';
+    }).join('\n');
+  }
+  function outcomesTable(rows) {
+    var out = rows.map(function (r) {
+      var u = r[1] ? ' <span class="muted">' + r[1] + '</span>' : '';
+      return '<tr><th>' + esc(r[0]) + u + '</th><td>' + n(r[3]) + '</td><td>' + fx(r[4], r[2]) + '</td><td>' + fx(r[5], r[2]) + '</td><td class="chgn">' + sg(r[5] - r[4], r[2]) + '</td></tr>';
+    }).join('');
+    return '<table class="tbl"><thead><tr><th>Marker</th><th>Members</th><th>Start mean</th><th>Latest mean</th><th>Change</th></tr></thead><tbody>' + out + '</tbody></table>';
+  }
+  function healRows(rows) {
+    var items = rows.filter(function (r) { return r[6] > 0; }).slice().sort(function (x, y) { return y[7] / y[6] - x[7] / x[6]; });
+    return items.map(function (r) {
+      var p = r[7] / r[6] * 100;
+      return '<div class="brow wv" tabindex="0" data-tip="' + esc(r[0]) + ': ' + n(r[7]) + ' of ' + n(r[6]) + ' members out of range at the start (' + esc(r[8]) + ') were back in range at the latest test (' + p.toFixed(1) + '%)">' +
+        '<div class="blbl">' + esc(r[0]) + '<small class="muted" style="display:block;font-size:11px">' + esc(r[8]) + '</small></div>' +
+        '<div class="btrack"><div class="bar" style="width:' + p.toFixed(1) + '%;background:var(--teal)"></div></div>' +
+        '<div class="bval"><b>' + p.toFixed(1) + '%</b><span>' + n(r[7]) + '/' + n(r[6]) + '</span></div></div>';
+    }).join('\n');
+  }
+  function a1cTrajTable(rows) {
+    return '<table class="tbl"><thead><tr><th>Time after activation</th><th>Members</th><th>Baseline mean</th><th>Mean at this point</th><th>Change (points)</th></tr></thead><tbody>' +
+      rows.map(function (r) { return '<tr><th>' + esc(r[0]) + '</th><td>' + n(r[1]) + '</td><td>' + r[2].toFixed(2) + '%</td><td>' + r[3].toFixed(2) + '%</td><td class="chg">' + sg(r[3] - r[2]) + '</td></tr>'; }).join('') +
+      '</tbody></table>';
+  }
+  function wtRows(rows) {
+    return rows.map(function (r) {
+      return '<div class="brow" tabindex="0" data-tip="' + r[0] + ': ' + sg(r[3], 1) + '% (' + sg(r[2], 1) + ' kg) · ' + n(r[1]) + ' members">' +
+        '<div class="blbl">' + r[0] + '<small class="muted" style="display:block">' + n(r[1]) + ' members</small></div>' +
+        '<div class="btrack"><div class="bar" style="width:' + Math.min(Math.abs(r[3]) / 4 * 100, 100).toFixed(1) + '%;background:var(--teal)"></div></div>' +
+        '<div class="bval"><b>' + sg(r[3], 1) + '%</b><span>' + sg(r[2], 1) + ' kg</span></div></div>';
+    }).join('\n');
+  }
+  function msPairs(rows) {
+    return rows.map(function (r, i) {
+      return '<div class="prow' + (i === 0 ? ' total' : '') + '" tabindex="0" data-tip="' + esc(r[0]) + ': start ' + r[2].toFixed(1) + ' → latest ' + r[3].toFixed(1) + ' (' + sg(r[3] - r[2], 1) + ') · ' + n(r[1]) + ' members">' +
+        '<div class="plbl">' + esc(r[0]) + '</div><div class="pbars">' +
+        '<div class="pb"><div class="bar" style="width:' + r[2].toFixed(1) + '%;background:var(--base)"></div><span class="pv">' + r[2].toFixed(1) + '</span></div>' +
+        '<div class="pb"><div class="bar" style="width:' + r[3].toFixed(1) + '%;background:var(--teal)"></div><span class="pv strong">' + r[3].toFixed(1) + '</span></div>' +
+        '</div></div>';
+    }).join('\n');
+  }
+  function msTable(rows) {
+    return '<table class="tbl"><thead><tr><th>Score</th><th>Members</th><th>Change</th><th>Improved</th></tr></thead><tbody>' +
+      rows.map(function (r, i) {
+        var d = r[3] - r[2], chg = Math.abs(d) < 0.05 ? '0.0' : sg(d, 1);
+        return '<tr' + (i === 0 ? ' class="total"' : '') + '><th>' + esc(r[0]) + '</th><td>' + n(r[1]) + '</td><td class="chgn">' + chg + '</td><td>' + pc(r[4], r[1]) + '</td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  function pairedTable(rows) {
+    return '<table class="tbl"><thead><tr><th>Questionnaire</th><th>Members rescreened</th><th>First mean</th><th>Latest mean</th><th>Change</th>' +
+      '<th>Moderate or higher, first → latest</th><th>Improved by 5+ points</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        return '<tr><th>' + esc(r[0]) + '</th><td>' + n(r[1]) + '</td><td>' + r[2].toFixed(2) + '</td><td>' + r[3].toFixed(2) + '</td><td class="chg">' + sg(r[3] - r[2]) + '</td>' +
+          '<td>' + pc(r[4], r[1]) + ' → ' + pc(r[5], r[1]) + ' <span class="muted">(' + r[7] + ')</span></td><td>' + pc(r[6], r[1]) + ' <span class="muted">(' + n(r[6]) + ')</span></td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+  function vfmt(x) { if (typeof x === 'string') return x; if (x == null) return '–'; return x < 1 ? String(Number(x.toFixed(2))) : fx(x, 1); }
+  function vitalsTable(rows) {
+    return '<table class="tbl"><thead><tr><th>Measure</th><th>Mean</th><th>Median</th><th>Members</th></tr></thead><tbody>' +
+      rows.map(function (r) {
+        var u = r[1] ? ' <span class="muted">' + r[1] + '</span>' : '';
+        var md = typeof r[3] === 'string' ? r[3] : (r[3] == null ? '–' : (r[3] < 1 ? r[3].toFixed(2) : fx(r[3], 1)));
+        return '<tr><th>' + esc(r[0]) + u + '</th><td>' + vfmt(r[2]) + '</td><td>' + md + '</td><td>' + n(r[4]) + '</td></tr>';
+      }).join('') + '</tbody></table>';
+  }
+
+  function render(D) {
+    document.getElementById('asof').textContent = D.asOf;
+    var L = D.live, A = D.a1c, Q = D.q5, S = D.snap, O = D.outc, M = D.mh, F = D.fs;
+    var below30 = Q.n - Q.bmiBands[3][1], mid = Q.bmiBands[1][1] + Q.bmiBands[2][1], hiTotal = Q.grid.hi_ob + Q.grid.hi_nob;
+    var lower = 0, same = 0, i, j;
+    A.baseTot = A.matrix.map(function (r) { return r.reduce(function (s, x) { return s + x; }, 0); });
+    A.lateTot = [0, 1, 2, 3].map(function (c) { return A.matrix.reduce(function (s, r) { return s + r[c]; }, 0); });
+    A.n = A.baseTot.reduce(function (s, x) { return s + x; }, 0);
+    for (i = 0; i < 4; i++) for (j = 0; j < 4; j++) { if (j < i) lower += A.matrix[i][j]; if (j === i) same += A.matrix[i][j]; }
+    var r2a = Math.round(D.rA1c * D.rA1c * 100), r2b = D.rBmi * D.rBmi * 100;
+    var multi = S.coreN - S.ncDist[0][1] - S.ncDist[1][1];
+    var ageN = S.ageBands.reduce(function (s, x) { return s + x[1]; }, 0);
+    var phqMod = M.phqB[2][1] + M.phqB[3][1] + M.phqB[4][1], gadMod = M.gadB[2][1] + M.gadB[3][1], pssMod = M.pssB[1][1] + M.pssB[2][1];
+    var html = '';
+
+    html += '<section class="panel" id="q3"><div class="qhead"><div><div class="note">Members, retention, business type and HbA1c movement</div></div></div>' +
+      '<div class="kpis">' +
+      kpi('', 'Live members today', n(L.live), 'Another ' + n(L.pending) + ' are starting and ' + n(L.onHold) + ' are on hold.') +
+      kpi('', 'Members with diabetes', n(L.liveDm), '<b>' + pc(L.liveDm, L.live) + '</b> of live members') +
+      kpi('', 'Time in programme', n(L.medTenure) + ' <small>days</small>', 'Median for live members') +
+      kpi('p', '6-month retention', pc(D.ret6.retained, D.ret6.activated), n(D.ret6.retained) + ' of ' + n(D.ret6.activated) + ' activated ' + D.ret6.start + ' to ' + D.ret6.end) +
+      kpi('p', '12-month retention', pc(D.ret12.retained, D.ret12.activated), n(D.ret12.retained) + ' of ' + n(D.ret12.activated) + ' activated ' + D.ret12.start + ' to ' + D.ret12.end) +
+      '</div><div class="grid g2">' +
+      '<div class="card"><h4>Live members by business type</h4><p class="cs">Share of live members</p>' + barRows(D.business, L.live) + '</div>' +
+      '<div class="card"><h4>Live members by time in programme</h4><p class="cs">Days since activation</p>' + barRows(D.tenure, L.live) +
+      '<div class="callout"><b>' + pc(D.tenure[2][1] + D.tenure[3][1], L.live) + '</b> of live members have been on the programme for 6 months or more.</div></div></div>' +
+      '<div class="sub-h"><h3>HbA1c movement — members with diabetes</h3><span class="note">Activated ' + A.start + ' to ' + A.end + ' · latest HbA1c a median ' + n(A.medDays) + ' days after activation</span></div>' +
+      '<div class="grid g2"><div class="card"><h4>Share of members in each HbA1c band</h4><p class="cs">Baseline compared with latest lab HbA1c</p>' +
+      '<div class="legend"><span><i style="background:var(--base)"></i>Baseline</span><span><i style="background:var(--teal)"></i>Latest</span></div>' + pairRows(A) +
+      '<div class="callout">HbA1c below 7% is the common population-control measure; each member\'s own target is set by their doctor.</div></div>' +
+      '<div class="card"><h4>Movement between HbA1c bands</h4><p class="cs">Members by baseline band (rows) and latest band (columns) · % of each row</p>' + matrixHtml(A) +
+      '<div class="chips"><span class="chip lo">Moved to a lower band <b>' + n(lower) + '</b> · ' + pc(lower, A.n) + '</span><span class="chip eq">Same band <b>' + n(same) + '</b> · ' + pc(same, A.n) + '</span></div></div></div>' +
+      '<div class="card mt"><h4>Change from baseline by starting HbA1c band</h4><p class="cs">Members who start higher see the largest fall · mean lab HbA1c</p><div class="tblwrap">' + startTable(A) + '</div></div>' +
+      '<div class="defs"><p><b>Retention:</b> members still in the programme 6 (or 12) months after activation ÷ members activated in the window shown on each card. "Still in the programme" means not moved to inactive or discharged before that point; the windows are 12 calendar months and move forward on the 1st of each month.</p>' +
+      '<p><b>Members with diabetes:</b> diabetes recorded at enrolment, or a baseline HbA1c of 6.5% or above.</p>' +
+      '<p><b>HbA1c movement:</b> includes members who have since left.</p>' +
+      '<p><b>Baseline and latest (used throughout):</b> baseline = each member\'s last value from 120 days before to 30 days after activation; latest = last value 80 or more days after activation. For live members\' starting values (BMI cut-offs and Health at the start), when nothing is recorded in that window, the first value in the next 60 days is used (not for HbA1c).</p></div></section>';
+
+    html += '<section class="panel" id="q5"><div class="qhead"><div><div class="l"><h2>HbA1c 8.5 and BMI 30 cut-offs in the Indian cohort</h2></div>' +
+      '<div class="note">Live members with diabetes · ' + n(Q.n) + ' with a baseline HbA1c and BMI</div></div></div>' +
+      '<div class="kpis k4">' +
+      kpi('', 'Mean BMI', Q.meanBmi.toFixed(1), 'Median ' + Q.medBmi.toFixed(1)) +
+      kpi('', 'Mean weight', Q.meanWt.toFixed(1) + ' <small>kg</small>', 'KP headline cohort: about 97 kg. Members at BMI 30 or above: ' + Q.obWt.toFixed(1) + ' kg') +
+      kpi('', 'Mean age', Math.round(Q.ageMean) + ' <small>years</small>', '<b>' + pc(Q.ageU50, Q.ageN) + '</b> are under 50') +
+      kpi('', 'BMI below 30', pc(below30, Q.n), n(below30) + ' members · ' + pc(mid, Q.n) + ' are at 23 to 29.9') +
+      '</div><div class="grid g2"><div class="card"><h4>Baseline BMI</h4><p class="cs">Share of members at each BMI level</p>' + barRows(Q.bmiBands, Q.n) + '</div>' +
+      '<div class="card"><h4>Who the KP headline cut-offs would include</h4><p class="cs">Baseline HbA1c and BMI</p><div class="quad">' +
+      '<div></div><div class="h">BMI 30 or above</div><div class="h">BMI below 30</div><div class="rh">HbA1c 8.5% or above</div>' +
+      '<div class="q both" tabindex="0" data-tip="Meets both cut-offs: ' + n(Q.grid.hi_ob) + ' members (' + pc(Q.grid.hi_ob, Q.n) + ')"><b>' + n(Q.grid.hi_ob) + '</b><span>' + pc(Q.grid.hi_ob, Q.n) + '</span><em>Meets both cut-offs</em></div>' +
+      '<div class="q" tabindex="0" data-tip="HbA1c 8.5% or above, BMI below 30: ' + n(Q.grid.hi_nob) + ' members (' + pc(Q.grid.hi_nob, Q.n) + ')"><b>' + n(Q.grid.hi_nob) + '</b><span>' + pc(Q.grid.hi_nob, Q.n) + '</span></div>' +
+      '<div class="rh">HbA1c below 8.5%</div>' +
+      '<div class="q" tabindex="0" data-tip="HbA1c below 8.5%, BMI 30 or above: ' + n(Q.grid.lo_ob) + ' members (' + pc(Q.grid.lo_ob, Q.n) + ')"><b>' + n(Q.grid.lo_ob) + '</b><span>' + pc(Q.grid.lo_ob, Q.n) + '</span></div>' +
+      '<div class="q" tabindex="0" data-tip="HbA1c below 8.5%, BMI below 30: ' + n(Q.grid.lo_nob) + ' members (' + pc(Q.grid.lo_nob, Q.n) + ')"><b>' + n(Q.grid.lo_nob) + '</b><span>' + pc(Q.grid.lo_nob, Q.n) + '</span></div>' +
+      '</div><div class="callout p">Of the ' + n(hiTotal) + ' members with HbA1c 8.5% or above, <b>' + pc(Q.grid.hi_nob, hiTotal, 0) + '</b> have a BMI below 30 and would sit outside a BMI 30 cut-off.</div></div></div>' +
+      '<div class="sub-h"><h3>Results by baseline BMI — members with diabetes</h3><span class="note">From the HbA1c movement group, with a baseline BMI · latest HbA1c a median ' + n(D.bmiMedDays) + ' days after activation</span></div>' +
+      '<div class="card"><h4>HbA1c, remission and weight by baseline BMI</h4><p class="cs">BMI 23 to 29.9 highlighted</p><div class="tblwrap">' + bmiTable(D.bmiOut) + '</div>' +
+      '<div class="callout">HbA1c fell by a similar amount at every BMI level, and about 1 in 5 members reached remission without medicines at every level. Weight loss was larger at higher BMI.</div></div>' +
+      '<div class="grid g32 mt"><div class="card"><h4>Members starting at HbA1c 8.5% or above</h4><p class="cs">The KP headline HbA1c group, by baseline BMI</p><div class="tblwrap">' + hiTable(D.bmiOut) + '</div></div>' +
+      '<div class="card"><h4>What is linked to the size of the HbA1c fall</h4><p class="cs">Share of the difference in HbA1c change between members</p>' +
+      '<div class="brow" tabindex="0" data-tip="Baseline HbA1c accounts for about ' + r2a + '% of the variation in HbA1c change"><div class="blbl">Baseline HbA1c</div><div class="btrack"><div class="bar" style="width:' + r2a + '%;background:var(--teal)"></div></div><div class="bval"><b>about ' + r2a + '%</b></div></div>' +
+      '<div class="brow" tabindex="0" data-tip="Baseline BMI accounts for ' + (r2b < 1 ? 'under 1%' : 'about ' + Math.round(r2b) + '%') + ' of the variation in HbA1c change"><div class="blbl">Baseline BMI</div><div class="btrack"><div class="bar" style="width:' + Math.max(r2b, 0.8).toFixed(1) + '%;background:var(--teal)"></div></div><div class="bval"><b>' + (r2b < 1 ? 'under 1%' : 'about ' + Math.round(r2b) + '%') + '</b></div></div>' +
+      '<div class="callout">The starting HbA1c, not BMI, is what tells apart members with larger and smaller falls.</div></div></div>' +
+      '<div class="defs"><p><b>Weight change at 1 year:</b> smart-scale weight from 7 days before to 14 days after activation, compared with 330 to 400 days after activation, for members with weights in both windows.</p>' +
+      '<p><b>*Remission without medicines:</b> Twin\'s CGM-based measure (glucose target met with no diabetes medicines), reached at any point in the programme.</p>' +
+      '<p><b>Share of the difference in HbA1c change:</b> how much of the member-to-member variation in HbA1c change lines up with each starting value (squared correlation).</p></div></section>';
+
+    html += '<section class="panel" id="snapshot"><div class="qhead"><div><div class="l"><h2>Health at the start — live members</h2></div><div class="note">Baseline labs and vitals</div></div></div>' +
+      '<div class="kpis k3">' +
+      kpi('', 'Mean age', S.meanAge.toFixed(1) + ' <small>years</small>', n(ageN) + ' members with age recorded') +
+      kpi('', 'Men · Women', pc(S.male, L.live, 0) + ' <small>· ' + pc(S.female, L.live, 0) + '</small>', n(S.male) + ' men · ' + n(S.female) + ' women') +
+      kpi('p', 'Two or more conditions', pc(multi, S.coreN), n(multi) + ' of ' + n(S.coreN) + ' with full core labs') +
+      '</div><div class="grid g2"><div class="card"><h4>Age</h4><p class="cs">Share of live members in each age group</p>' + barRows(S.ageBands, ageN) +
+      '<div class="callout">' + pc(S.ageBands[0][1] + S.ageBands[1][1], ageN) + ' of live members are under 50.</div></div>' +
+      '<div class="card"><h4>Members by number of metabolic conditions</h4><p class="cs">Of six: diabetes, obesity, raised BP, abnormal lipids, fatty liver risk, reduced kidney function</p>' + barRows(S.ncDist, S.coreN) + '</div></div>' +
+      '<div class="sub-h"><h3>Conditions found at the start</h3><span class="note">Share of live members with that test at baseline</span></div><div class="tiles">' + tilesHtml(S.tiles) + '</div>' +
+      '<div class="defs"><p><b>Full core labs:</b> baseline HbA1c, BMI, blood pressure and a lipid profile all recorded. <b>Fatty liver risk:</b> hepatic steatosis index = 8 × ALT ÷ AST + BMI, plus 2 for women and 2 for diabetes; above 36 indicates likely fatty liver.</p></div></section>';
+
+    html += '<section class="panel" id="outcomes"><div class="qhead"><div><div class="l"><h2>Metabolic outcomes — start compared with latest</h2></div>' +
+      '<div class="note">All members activated ' + O.start + ' to ' + O.end + ' with a value at both points · latest test a median of about ' + months(O.medDays) + ' months after activation</div></div></div>' +
+      '<div class="grid g2"><div class="card"><h4>Labs and vitals</h4><p class="cs">Mean values · change = latest minus start</p><div class="tblwrap">' + outcomesTable(O.rows) + '</div></div>' +
+      '<div class="card"><h4>Back in range at the latest test</h4><p class="cs">Of members out of range at the start (level shown under each name), the share in range at the latest test</p>' + healRows(O.rows) + '</div></div>' +
+      '<div class="defs"><p><b>Members:</b> all conditions (not only diabetes), including members who have since left. Blood pressure, BMI and waist are recorded at fewer follow-up visits, so their member counts are smaller.</p></div></section>';
+
+    html += '<section class="panel" id="progress"><div class="qhead"><div><div class="l"><h2>Progress over time</h2></div><div class="note">Members activated ' + O.start + ' to ' + O.end + '</div></div></div>' +
+      '<div class="grid g2"><div class="card"><h4>HbA1c over time — members with diabetes</h4><p class="cs">Lab HbA1c closest to each point, compared with the same members\' baseline</p><div class="tblwrap">' + a1cTrajTable(D.a1cTraj) + '</div>' +
+      '<div class="callout">The fall is in place by about 3 months and holds at about 12 months.</div></div>' +
+      '<div class="card"><h4>Weight over time — smart-scale weights</h4><p class="cs">Mean change from the weight at activation, all members</p>' + wtRows(D.wtTraj) +
+      '<div class="callout"><b>' + pc(D.wtLoss5_12, D.wtTraj[3][1]) + '</b> of members weighed at 12 months (' + n(D.wtLoss5_12) + ') had lost 5% or more of their starting weight.</div></div></div>' +
+      '<div class="defs"><p><b>HbA1c points:</b> nearest lab result within 60 to 135 days (about 3 months), 150 to 225 days (6 months), 240 to 315 days (9 months) and 330 to 420 days (12 months) after activation.</p>' +
+      '<p><b>Weight:</b> median smart-scale weight at 75 to 105 days (3 months), 165 to 195 days (6 months) and 255 to 285 days (9 months) after activation; the start and 12-month windows are the same as for weight change at 1 year above.</p></div></section>';
+
+    html += '<section class="panel" id="mscores"><div class="qhead"><div><div class="l"><h2>Metabolic scores — start and latest</h2></div><div class="note">Live members · out of 100, higher is better</div></div></div>' +
+      '<div class="grid g2"><div class="card"><h4>All 10 scores and the overall score</h4><p class="cs">Mean at the start and latest, same members</p>' +
+      '<div class="legend"><span><i style="background:var(--base)"></i>Start</span><span><i style="background:var(--teal)"></i>Latest</span></div><div>' + msPairs(D.ms) + '</div></div>' +
+      '<div class="card"><h4>Scores in detail</h4><p class="cs">Same members as the chart</p><div class="tblwrap">' + msTable(D.ms) + '</div></div></div>' +
+      '<div class="defs"><p><b>Metabolic scores:</b> Twin\'s daily scores for each body system, built from labs, vitals, medicines and device data; the overall score (Twin 10) combines them. <b>Start</b> = first score 14 to 45 days after activation, once onboarding labs and vitals are in; <b>latest</b> = most recent score, at least 28 days after the start. Improved = latest score higher than the start.</p></div></section>';
+
+    html += '<section class="panel" id="mental"><div class="qhead"><div><div class="l"><h2>Mental health — PHQ-9, GAD-7 and PSS-10</h2></div><div class="note">Member questionnaire responses from ' + M.first + ' to ' + M.last + '</div></div></div>' +
+      '<div class="kpis">' +
+      kpi('', 'Members screened', n(M.phqN), 'Includes ' + n(M.phqLive) + ' of today\'s live members (' + pc(M.phqLive, L.live) + ')') +
+      kpi('', 'Depression, moderate or higher', pc(phqMod, M.phqN), 'PHQ-9 of 10 or above at first screen') +
+      kpi('', 'Anxiety, moderate or higher', pc(gadMod, M.gadN), 'GAD-7 of 10 or above at first screen') +
+      kpi('', 'Perceived stress, moderate or high', pc(pssMod, M.pssN), 'PSS-10 of 14 or above at first screen') +
+      kpi('p', 'Self-harm thoughts reported', pc(M.item9, M.phqN), n(M.item9) + ' members, PHQ-9 item 9 above 0 at first screen') +
+      '</div><div class="grid g3">' +
+      '<div class="card"><h4>PHQ-9 · depression</h4><p class="cs">First screen</p>' + barRows(M.phqB, M.phqN) + '</div>' +
+      '<div class="card"><h4>GAD-7 · anxiety</h4><p class="cs">First screen · ' + n(M.gadN) + ' members</p>' + barRows(M.gadB, M.gadN) + '</div>' +
+      '<div class="card"><h4>PSS-10 · perceived stress</h4><p class="cs">First screen · ' + n(M.pssN) + ' members</p>' + barRows(M.pssB, M.pssN) + '</div></div>' +
+      '<div class="card mt"><h4>Members screened again</h4><p class="cs">First response compared with the latest response at least 28 days later · a median of about ' + months(M.pairedMedDays) + ' months apart</p>' +
+      '<div class="tblwrap">' + pairedTable(M.paired) + '</div>' +
+      '<div class="callout">Mean scores ' + (M.paired.every(function (r) { return r[3] < r[2]; }) ? 'fell on all three questionnaires' : 'changed as shown') + ' among rescreened members. Self-harm thoughts were reported by ' + n(M.item9Paired[0]) + ' of them at the first screen and ' + n(M.item9Paired[1]) + ' at the latest.</div></div>' +
+      '<div class="defs"><p>Responses without a member ID are not included. <b>Live members</b> = members marked active in the questionnaire responses.</p>' +
+      '<p><b>Scoring:</b> PHQ-9 0 to 27, GAD-7 0 to 21, PSS-10 0 to 40 (items 4, 5, 7 and 8 reverse-scored; where more than one option was ticked, the average of the ticked options is used). Bands as shown on each card.</p></div></section>';
+
+    html += '<section class="panel" id="facescan"><div class="qhead"><div><div class="l"><h2>Facial scan and Twin Composite Health Score</h2></div><div class="note">Most recent face scan per member, ' + F.first + ' to ' + D.asOf + '</div></div></div>' +
+      '<div class="kpis k4">' +
+      kpi('', 'Members scanned', n(F.mem), n(F.all) + ' people scanned in all, including camps and onboarding') +
+      kpi('', 'Scanned in last 90 days', n(F.mem90), 'Members with a scan from ' + F.from90 + ' to ' + D.asOf) +
+      kpi('', 'BMI 25 or above', pc(F.bmi25, F.mem), n(F.bmi25) + ' members') +
+      kpi('p', 'HRV (SDNN) below 50 ms', pc(F.sdnnLow, F.sdnnN), n(F.sdnnLow) + ' of ' + n(F.sdnnN) + ' members with HRV measured') +
+      '</div><div class="grid g2"><div class="card"><h4>Face-scan measures — members</h4><p class="cs">Camera-based estimates</p><div class="tblwrap">' + vitalsTable(F.vitals) + '</div></div>' +
+      '<div><div class="card"><h4>Twin Composite Health Score bands</h4><p class="cs">Higher is better</p>' + barRows(F.bands, F.mem) + '</div></div></div>' +
+      '<div class="defs"><p><b>Face scan:</b> only people with a Twin member ID are counted as members. <b>Twin Composite Health Score:</b> the overall score from the face scan.</p></div></section>';
+
+    html += '<div class="foot">Source: Twin India clinical records, member questionnaires and face scans. Test and demo records excluded. Percentages are rounded to one decimal, so groups may not add to exactly 100%. Updated daily.</div>';
+    document.getElementById('content').innerHTML = html;
+  }
+
+  function tips() {
+    var tip = document.createElement('div'); tip.className = 'tip'; tip.setAttribute('role', 'tooltip'); document.body.appendChild(tip);
+    function place(x, y) { var w = tip.offsetWidth, h = tip.offsetHeight, vw = window.innerWidth, vh = window.innerHeight; var l = x + 14, t = y + 14; if (l + w > vw - 8) l = x - w - 14; if (t + h > vh - 8) t = y - h - 14; tip.style.left = Math.max(8, l) + 'px'; tip.style.top = Math.max(8, t) + 'px'; }
+    function show(t, x, y) { tip.textContent = t.getAttribute('data-tip'); tip.style.opacity = 1; place(x, y); }
+    document.addEventListener('mousemove', function (e) { var t = e.target.closest && e.target.closest('[data-tip]'); if (t) show(t, e.clientX, e.clientY); else tip.style.opacity = 0; });
+    document.addEventListener('focusin', function (e) { var t = e.target.closest && e.target.closest('[data-tip]'); if (t) { var r = t.getBoundingClientRect(); show(t, r.left + r.width / 2, r.bottom); } });
+    document.addEventListener('focusout', function () { tip.style.opacity = 0; });
+  }
+
+  tips();
+  fetch('data.json?v=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(render)
+    .catch(function () { document.getElementById('content').innerHTML = '<div class="card">The latest numbers could not be loaded. Please refresh the page in a minute.</div>'; });
+})();
+
+</script>
+</body>
+</html>
